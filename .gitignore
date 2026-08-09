@@ -1,0 +1,4 @@
+# Virtual Environment (Crucial to exclude)
+venv/
+.venv/
+env/
