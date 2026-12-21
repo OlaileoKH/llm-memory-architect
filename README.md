@@ -1,17 +1,17 @@
-# 🧠 Unified Memory Hub Dashboard
+# Unified Memory Hub Dashboard
 
 An interactive Streamlit web dashboard designed to demonstrate structural differences between **Conversation Buffer Memory** and **Conversation Window Memory** configurations during LLM orchestration. 
 
 This repository expands a local terminal chat loop architecture into a production-ready graphical sandbox interface utilizing local model nodes.
 
-## 🚀 System Architecture Layout
+## System Architecture Layout
 - **Front End Dashboard:** Streamlit UI (Split view chat simulator & active JSON engine tracker)
 - **Local Inference Engine:** Ollama running `llama3.2:3b` or equivalent configurations
 - **Data Persistence:** Memory vault tracking structures via application session states
 
 ---
 
-## 💻 Technical Prerequisites
+## Technical Prerequisites
 Ensure your local host contains the following software environments:
 
 1. **Python 3.9+** Installed
@@ -23,7 +23,7 @@ Ensure your local host contains the following software environments:
 
 ---
 
-## ⚙️ Installation & App Launch 
+## Installation & App Launch 
 
 1. **Clone the repository files to your storage drive:**
    ```bash
@@ -50,7 +50,7 @@ Ensure your local host contains the following software environments:
 
 ---
 
-## 🛠️ Sandbox Configurations & Features
+## Sandbox Configurations & Features
 
 ### 1. Conversation Buffer Memory Mode
 - **Logic:** Forwards the absolute complete chat list transcript parameters straight to the model API payload.
